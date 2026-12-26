@@ -1,5 +1,5 @@
 {
   "redirects": [
-    { "source": "/(.*)", "destination": "https://www.venturimods.com/$1", "permanent": true }
+    { "source": "/(.*)", "destination": "https://www.vornovamods.com/$1", "permanent": true }
   ]
 }
